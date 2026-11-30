@@ -453,3 +453,8 @@ Arşivdeki her görsel burada ne olduğuyla yazılı. Bir görsel lazım olduğu
 - acil-durumlar/ — Elif acil durum sahneleri: deprem, çök-kapan-tutun, merdiven, yangın zili/duman, 112, acil durum çantası, dede hastalandı, arkadaşı düştü, rozet (13 görsel, OKU-BENI.md)
 
 - dijo-gercek/dijo-bas-kirmizi.png, -mavi.png, -yesil.png, -turuncu.png — Gerçek Dijo başı, renkli metalik (logo.png renklendirildi); Okuma Kitapçığım 7 dikey okuma şeritlerinde kullanıldı (28 Kasım 2026)
+
+## yerli-mali çerçeveler (30 Kasım 2026)
+- yerli-mali/cerceve-hasir-sepet.jpg — Hasır sepet örgülü dikey A4 çerçeve, köşelerde nar-incir-kayısı-kiraz, ortası boş ekru (Yerli Malı sepet panosu söz kartları)
+- yerli-mali/cerceve-kilim.jpg — Anadolu kilimi desenli püsküllü dikey A4 çerçeve, ortası boş ekru (Yerli Malı pazar panosu söz kartları ve kilim başlık)
+- yerli-mali/cerceve-teknoloji-metal.jpg — Gümüş metal, kırmızı kenarlı, devre çizgili, üstte Türk bayrağı rozetli dikey A4 çerçeve (Yerli Üretim panosu söz kartları)
