@@ -458,3 +458,6 @@ Arşivdeki her görsel burada ne olduğuyla yazılı. Bir görsel lazım olduğu
 - yerli-mali/cerceve-hasir-sepet.jpg — Hasır sepet örgülü dikey A4 çerçeve, köşelerde nar-incir-kayısı-kiraz, ortası boş ekru (Yerli Malı sepet panosu söz kartları)
 - yerli-mali/cerceve-kilim.jpg — Anadolu kilimi desenli püsküllü dikey A4 çerçeve, ortası boş ekru (Yerli Malı pazar panosu söz kartları ve kilim başlık)
 - yerli-mali/cerceve-teknoloji-metal.jpg — Gümüş metal, kırmızı kenarlı, devre çizgili, üstte Türk bayrağı rozetli dikey A4 çerçeve (Yerli Üretim panosu söz kartları)
+
+## oo (Ö sesi, 17 Aralık 2026)
+- oo/kitapcik12-kapak-ninem-mine-omer-okuma.jpg — Karlı akşam, Ninem, Mine ve Ömer halıda mor-sarı çizgili örgü örtünün altında kitap okuyor, örtüde uyuyan tekir kedi, yün sepeti, çay (Okuma Kitapçığım 12 kapağı, yazısız, yatay 4:3)
