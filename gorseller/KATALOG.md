@@ -461,3 +461,6 @@ Arşivdeki her görsel burada ne olduğuyla yazılı. Bir görsel lazım olduğu
 
 ## oo (Ö sesi, 17 Aralık 2026)
 - oo/kitapcik12-kapak-ninem-mine-omer-okuma.jpg — Karlı akşam, Ninem, Mine ve Ömer halıda mor-sarı çizgili örgü örtünün altında kitap okuyor, örtüde uyuyan tekir kedi, yün sepeti, çay (Okuma Kitapçığım 12 kapağı, yazısız, yatay 4:3)
+
+## yeni-yil (19 Aralık 2026) — dosyalar2 deposunda: dosyalar2/gorseller/yeni-yil/
+- Kapadokya gün doğumu zemini, çini ve kilim desenli sıcak hava balonları, boyama balonu, çinili konak kapısı, güneşli karlı yol, kardan adam gövdesi ve parçaları (kilim bere, atkı, eldiven, düğme, tabela), boş kar küresi, kanatsız güvercin ve zeytin dalı. Liste: dosyalar2/gorseller/yeni-yil/OKU-BENI.md
