@@ -12,6 +12,7 @@ Yayın adresi: `https://oogretmen1-tech.github.io/dosyalar/<klasör>/<dosya-adı
 - Bütün yeni PDF, Word, PPTX ve sayfa görselleri **`oogretmen1-tech/dosyalar4`** deposuna yüklenir. Klasör adları aşağıdaki tabloyla aynıdır; klasör yoksa aç.
 - Bağlamak için: `add_repo` (owner `oogretmen1-tech`, repo `dosyalar4`, access `push`), sonra klonla.
 - HTML sayfalardaki, kartlardaki ve ön izlemelerdeki bağlantılar `https://dijitalogretmen.org/dosyalar4/<klasör>/<dosya-adı>` adresini gösterir.
+- Haftalık değerlendirme sayfasındaki HAFTALAR listesinde yeni satırlara `dep:'dosyalar4'` yazılır; eski satırlar olduğu gibi kalır.
 - **Kalıplar dosyalar3'te kaldı:** `dosyalar3/sablon/` (canli-set, dilimizin-zenginlikleri vb.) oradan OKUNUR, yani dosyalar3'ü de bağla. Bitmiş örnekler de orada.
 - Yeni görseller `dosyalar4/gorseller/` klasörüne kaydedilir. Eski görsel arşivleri (`dosyalar/gorseller`, `dosyalar2/gorseller`, `dosyalar3/gorseller`) yerinde durur, görsel ararken dördüne de bakılır.
 - Eski dosyalar yerinde kalır; taşınmaz, silinmez. Yalnızca var olan bir dosyanın düzeltilmiş hâli kendi yerinde yenilenir.
