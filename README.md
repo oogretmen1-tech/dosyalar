@@ -5,16 +5,17 @@ Ana depo GitHub Pages 1 GB sınırını aştığı için (5 Kasım 2026) PDF, Wo
 
 Yayın adresi: `https://oogretmen1-tech.github.io/dosyalar/<klasör>/<dosya-adı>`
 
-## ÖNCE BUNU OKU — YENİ DOSYALAR BURAYA DEĞİL, `dosyalar3` DEPOSUNA (24 Aralık 2026, Hasan onayladı)
+## ÖNCE BUNU OKU — YENİ DOSYALAR `dosyalar4` DEPOSUNA (31 Aralık 2026, Hasan onayladı)
 
-Bu depo (`dosyalar`) 1 GB yayın sınırını geçti, `dosyalar2` de dolmak üzere. **İkisine de yeni dosya eklenmez.** Zamanlanmış görevlerin metninde "dosyalar" ya da "dosyalar2" yazsa bile bu kural geçerlidir:
+`dosyalar`, `dosyalar2` ve `dosyalar3` dolu ya da dolmak üzere (dosyalar3 889 MB, sınır 1 GB). **Üçüne de yeni dosya eklenmez.** Zamanlanmış görevlerin metninde "dosyalar3" (ya da "dosyalar", "dosyalar2") yazsa bile bu kural geçerlidir:
 
-- Bütün yeni PDF, Word, PPTX ve sayfa görselleri **`oogretmen1-tech/dosyalar3`** deposuna yüklenir. Klasör adları aşağıdaki tabloyla aynıdır.
-- Bağlamak için: `add_repo` (owner `oogretmen1-tech`, repo `dosyalar3`, access `push`), sonra klonla.
-- HTML sayfalardaki, kartlardaki ve ön izlemelerdeki bağlantılar `https://dijitalogretmen.org/dosyalar3/<klasör>/<dosya-adı>` adresini gösterir.
-- Yeni görseller de `dosyalar3/gorseller/` klasörüne kaydedilir. Eski görsel arşivleri (`dosyalar/gorseller`, `dosyalar2/gorseller`) yerinde durur, görsel ararken üçüne de bakılır.
+- Bütün yeni PDF, Word, PPTX ve sayfa görselleri **`oogretmen1-tech/dosyalar4`** deposuna yüklenir. Klasör adları aşağıdaki tabloyla aynıdır; klasör yoksa aç.
+- Bağlamak için: `add_repo` (owner `oogretmen1-tech`, repo `dosyalar4`, access `push`), sonra klonla.
+- HTML sayfalardaki, kartlardaki ve ön izlemelerdeki bağlantılar `https://dijitalogretmen.org/dosyalar4/<klasör>/<dosya-adı>` adresini gösterir.
+- **Kalıplar dosyalar3'te kaldı:** `dosyalar3/sablon/` (canli-set, dilimizin-zenginlikleri vb.) oradan OKUNUR, yani dosyalar3'ü de bağla. Bitmiş örnekler de orada.
+- Yeni görseller `dosyalar4/gorseller/` klasörüne kaydedilir. Eski görsel arşivleri (`dosyalar/gorseller`, `dosyalar2/gorseller`, `dosyalar3/gorseller`) yerinde durur, görsel ararken dördüne de bakılır.
 - Eski dosyalar yerinde kalır; taşınmaz, silinmez. Yalnızca var olan bir dosyanın düzeltilmiş hâli kendi yerinde yenilenir.
-- Aşağıdaki kurallarda geçen "bu depo" sözü yeni yüklemelerde `dosyalar3` olarak okunur. Silme koruması aynen geçerlidir.
+- Aşağıdaki kurallarda geçen "bu depo" sözü yeni yüklemelerde `dosyalar4` olarak okunur. Silme koruması aynen geçerlidir.
 
 ## YÜKLEME KURALLARI (zamanlanmış görevler dahil herkes için)
 
@@ -22,7 +23,7 @@ Bu depo (`dosyalar`) 1 GB yayın sınırını geçti, `dosyalar2` de dolmak üze
 
 | Dosya | Depo |
 |---|---|
-| PDF, Word (.docx), PowerPoint (.pptx), video (.mp4), büyük görseller, zip olmayan diğer indirilebilir dosyalar | **dosyalar3** (24 Aralık 2026'dan itibaren) |
+| PDF, Word (.docx), PowerPoint (.pptx), video (.mp4), büyük görseller, zip olmayan diğer indirilebilir dosyalar | **dosyalar4** (31 Aralık 2026'dan itibaren) |
 | HTML sayfalar, index.html, onizleme-kapaklar.js, istatistik dosyası, küçük ön izleme görselleri | **ana depo** (oogretmen1-tech.github.io) |
 
 - Ana depoya bundan sonra hiçbir PDF, Word, PPTX veya MP4 eklenmez.
